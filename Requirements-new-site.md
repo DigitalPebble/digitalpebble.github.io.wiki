@@ -8,5 +8,9 @@
 
 # Main ideas
 
-# Sources of inspiration
+# Sources of inspiration / people doing similar things
+
+* https://www.openindex.io/
+* http://www.scaleunlimited.com/
+
 
