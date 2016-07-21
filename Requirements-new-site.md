@@ -17,7 +17,13 @@ Machine learning and text classification
 
 Add blog section to menu? within iframe
 
+Add who are we? or team? separate page or paragraph
+
 Twitter feed?
+
+Idea : span whole page + add proper footer with copyrights
+Clients : stretch text descriptions 
+
 
 # Sources of inspiration / people doing similar things
 
