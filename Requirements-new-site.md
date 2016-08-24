@@ -32,4 +32,11 @@ Clients : stretch text descriptions
 * https://internetmemory.net/en/
 * http://www.textminingsolutions.co.uk/
 
+# colour schemes
+used [https://color.adobe.com/] on logo and [https://www.easycalculation.com/colorconverter/rgb-coder.php] for conversion
 
+* rgb(188, 101, 84) => #BC6554
+* rgb(209, 149, 137) => #D19589
+* rgb(251, 245, 244) => #FBF5F4
+* rgb(191, 191, 191) => #BFBFBF
+* rgb(153, 153, 153) => #999999
