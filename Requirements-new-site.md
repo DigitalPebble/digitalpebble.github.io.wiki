@@ -10,10 +10,9 @@
 
 Home page : general considerations
 Services : details on tools and technologies. Consulting and training on 
-Web crawling with StormCrawler or Apache Nutch
-Natural language processing with GATE or Apache UIMA
+Web crawling with StormCrawler
 Search with Elasticsearch or Apache SOLR
-Machine learning and text classification
+Big / Fast Data with Apache Flink or Apache Storm
 
 Add blog section to menu? within iframe
 
